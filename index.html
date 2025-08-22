@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+  <title>DEVELOPPEMENT WEB</title>
+</head>
+
+<body>
+  <!-- navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <img src="logo.jpg" alt="" height="50" width="50">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" href="#">Accueil</a>
+        <a class="nav-link" href="#">Services</a>
+        <a class="nav-link" href="#">Apropos</a>
+        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">contact</a>
+      </div>
+    </div>
+  </div>
+</nav>
+ 
+  <!-- services -->
+  <div class="row">
+    <div class="col-3">
+      <div class="card" style="width: 18rem;">
+        <img src="seo.jpg" class="card-img-top" alt="..." height="170" width="170">
+        <div class="card-body">
+          <h5 class="card-title">seo</h5>
+          <p class="card-text">En développement web, le SEO la visibilité d'un site web dans les résultats des moteurs
+            de recherche, comme Google, afin d'attirer un trafic organique et qualifié</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="card" style="width: 18rem;">
+        <img src="kh.jpg" class="card-img-top" alt="..." height="198" width="198">
+        <div class="card-body">
+          <h5 class="card-title">DEPLOIEMENT</h5>
+          <p class="card-text">En contexte web, le déploiement web désigne le processus de rendre une application web
+            accessible aux utilisateurs finaux.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="card" style="width: 18rem;">
+        <img src="concep.jpg" class="card-img-top" alt="..." height="175" width="175">
+        <div class="card-body">
+          <h5 class="card-title">CONCEPTION</h5>
+          <p class="card-text">l'ensemble du processus de planification, de création et de mise en œuvre de l'aspect
+            visuel et de l'expérience utilisateur d'un site web ou d'une application web.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-3">
+      <div class="card" style="width: 18rem;">
+        <img src="regar.jpg" class="card-img-top" alt="..." height="150" width="150">
+        <div class="card-body">
+          <h5 class="card-title">INTEGRATION</h5>
+          <p class="card-text">Aperçu IA
+            L'intégration web est le processus qui consiste à traduire la conception visuelle d'un site web (maquette)
+            en code informatique fonctionnel, principalement en utilisant HTML, CSS et JavaScript.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- A propos -->
+  <div id="carouselExample" class="carousel slide">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="seo.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="kh.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="concep.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="regar.jpg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- contact -->
+ <section class="contact" id="contact">
+    <div class="titre noir">
+       <h2 class="titre-texte"><span>C</span>ontact</h2>
+       <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Tenetur, doloremque obcaecati provident veniam soluta omnis accusamus, quae commodi ad vero dolore, aspernatur atque delectus quas qui corrupti repellat consequuntur reprehenderit.</p>
+       </div>
+    <div class="contactform">
+         <h3>Envoyer un message</h3>
+         <div class="inputboite">
+            <input type="text" placeholder="Nom">
+         </div>
+            <div class="inputboite">
+         <input type="text" placeholder="Email">
+            </div>
+            <div class="inputboite">
+                 <textarea placeholder="message"></textarea>
+            </div>
+            <div class="inputboite">
+                <input type="submit" value="Envoyer">
+        </div>
+    </div>
+ </section>
+  
+ 
+  <!-- footer -->
+  <footer class="footer">
+    <div class="img">
+      <img src="images/fac.jpg.png" alt="" height="50" width="50">
+      <img src="images/insta.jpg" alt="" height="50" width="50">
+      <img src="images/wat.jpg.png" alt="" height="50" width="50">
+    </div>
+    <p>Adresse: hlm grand yoff,villa:1350</p>
+    <input type="color" value="#333">
+
+  </footer>
+</body>
+</html>
